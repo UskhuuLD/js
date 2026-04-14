@@ -1,0 +1,48 @@
+.huree{
+    background-color: rgb(252, 255, 214);
+    width: 100%;
+    height: 1000px;
+    margin-top: -300px; 
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.box{ 
+    margin-top: 600px;
+    margin-left: -350px;
+}
+#lilbox{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    border-radius: 30px;
+    border-style: dotted;
+    margin-top: 300px;
+    margin-left: -320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: italic;
+    
+}
+#chiher{background-color: pink;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    border-style: none;
+}
+#byluu{background-color: pink;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    border-style: none;
+}
+#zairmag{
+    background-color: pink;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    border-style: none;
+}
