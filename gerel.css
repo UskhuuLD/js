@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.on{
+    position: absolute;
+}
+.off{
+    position: relative;
+}
+.off img{width: 100px;
+    height: 100px;
+}
+.on img{width: 100px;
+    height: 100px;
+}

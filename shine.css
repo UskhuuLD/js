@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.zuuntal{width: 50%;
+    height: 100vh;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.baruuntal{width: 50%;
+    height: 100vh;
+    background-color:blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.zuuntal button{
+    width: 50px;
+    height: 50px;
+}
+.baruuntal button{
+    width: 50px;
+    height: 50px;
+}
